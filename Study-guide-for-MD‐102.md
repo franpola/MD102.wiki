@@ -1,5 +1,5 @@
 ## Prepare infrastructure for devices (25–30%)
-
+***
  **Add devices to Microsoft Entra ID**
 
 * Choose an appropriate device join type
@@ -7,10 +7,9 @@
 * Register devices to Microsoft Entra ID
 * Plan and implement groups for devices in Microsoft Entra ID
 
-## Documentation 
 
 [Microsoft device join types](https://learn.microsoft.com/en-us/entra/identity/devices/)
-
+***
 
 **Enroll devices to Microsoft Intune**
 
