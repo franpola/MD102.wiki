@@ -1,4 +1,4 @@
-## Study guide for MD-102
+## Prepare for success ; Study guide for MD-102
 
 ## Prepare infrastructure for devices (25–30%)
 
