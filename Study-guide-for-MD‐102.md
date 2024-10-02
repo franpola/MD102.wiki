@@ -7,6 +7,11 @@
 * Register devices to Microsoft Entra ID
 * Plan and implement groups for devices in Microsoft Entra ID
 
+### Links
+
+[Microsoft device join types](https://learn.microsoft.com/en-us/entra/identity/devices/)
+
+
 **Enroll devices to Microsoft Intune**
 
 * Configure enrollment settings
