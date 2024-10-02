@@ -7,7 +7,7 @@
 * Register devices to Microsoft Entra ID
 * Plan and implement groups for devices in Microsoft Entra ID
 
-### Links
+## Documentation 
 
 [Microsoft device join types](https://learn.microsoft.com/en-us/entra/identity/devices/)
 
