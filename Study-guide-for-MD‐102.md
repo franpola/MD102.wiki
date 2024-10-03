@@ -1,5 +1,5 @@
 ## Prepare infrastructure for devices (25–30%)
-***
+
  **Add devices to Microsoft Entra ID**
 
 * Choose an appropriate device join type
