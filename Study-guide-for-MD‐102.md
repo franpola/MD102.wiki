@@ -2,13 +2,14 @@
 
  **Add devices to Microsoft Entra ID**
 
-* Choose an appropriate device join type
-* Join devices to Microsoft Entra ID
-* Register devices to Microsoft Entra ID
-* Plan and implement groups for devices in Microsoft Entra ID
-
-
+1. Choose an appropriate device join type. <br>
 [Microsoft device join types](https://learn.microsoft.com/en-us/entra/identity/devices/)
+1. Join devices to Microsoft Entra ID
+1. Register devices to Microsoft Entra ID
+1. Plan and implement groups for devices in Microsoft Entra ID
+
+
+
 ***
 
 **Enroll devices to Microsoft Intune**
