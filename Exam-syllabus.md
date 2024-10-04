@@ -114,3 +114,10 @@ You must have experience with Microsoft Entra ID and Microsoft 365 technologies,
 
 ## Study resources
 We recommend that you train and get hands-on experience before you take the exam.
+
+| Study resources | Links to learning and documentation |
+|-----------------|-------------------------------------|
+| Get trained | [Choose from self-paced learning paths and modules or take an instructor-led course](https://learn.microsoft.com/en-us/credentials/certifications/exams/md-102#two-ways-to-prepare) |
+| Find documentation | [Windows Documentation](https://learn.microsoft.com/en-us/windows/) <br> [Windows client documentation for IT Pros](https://learn.microsoft.com/en-us/windows/resources/) <br> [Configure Windows client](https://learn.microsoft.com/en-us/windows/configuration/) <br> [Windows client deployment resources and documentation](https://learn.microsoft.com/en-us/windows/deployment/) <br> [Manage Windows client](https://learn.microsoft.com/en-us/windows/client-management/) <br> [Windows security](https://learn.microsoft.com/en-us/windows/security/) <br> [Windows Autopilot documentation](https://learn.microsoft.com/en-us/mem/autopilot/) <br> [Microsoft Intune documentation](https://learn.microsoft.com/en-us/mem/intune/) <br> [Microsoft Endpoint Manager documentation](https://learn.microsoft.com/en-us/mem/) <br> [Windows application management](https://learn.microsoft.com/en-us/windows/application-management/) |
+
+
