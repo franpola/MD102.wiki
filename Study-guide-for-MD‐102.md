@@ -52,3 +52,18 @@ Methods for deploying and configuring Windows
 ***Dynamic provisioning seeks to avoid needing on-premises infrastructure and resource-intensive reimaging procedures.***
 
 [Windows 11 annual update is supported for maximum 24 monthns. (36 for Enterprise and Education editions)](https://learn.microsoft.com/es-es/windows/release-health/windows11-release-information)
+
+**Types of transformations available currently when deploying dynacmic provisioning**
+
+**Provisioning packages.** A provisioning package is created using the Windows Configuration
+Designer and can send one or more configurations to apps and settings on adevice.
+
+**Subscription Activation.** Windows 11 Subscription Activation allows you to automatically
+upgrade devices from Windows 11 Pro to Windows 11 Enterprise without entering a
+product key or performing a restart.
+
+**Azure AD join with automatic MDM enrollment.** A device can be joined to Azure
+AD and automatically enrolled into the organizational MDM solution by having users
+enter their work or school account details. Once enrolled, MDM will configure the
+device to the organization’s policies.
+
