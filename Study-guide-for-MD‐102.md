@@ -50,3 +50,5 @@ Methods for deploying and configuring Windows
 * remove, and configure apps
 
 ***Dynamic provisioning seeks to avoid needing on-premises infrastructure and resource-intensive reimaging procedures.***
+
+[Windows 11 annual update is supported for maximum 24 monthns. (36 for Enterprise and Education editions)](https://learn.microsoft.com/es-es/windows/release-health/windows11-release-information)
