@@ -1,19 +1,52 @@
-## Prepare infrastructure for devices (25–30%)
+## Chapter 1 - Deploy Windows client
 
- **Add devices to Microsoft Entra ID**
+* **Skill 1.1 : Prepare for a Windows client deployment**
+* **Skill 1.2 : Plan and implement a Windows client deployment by using Windows**
+* **Skill 1.3 : Plan and implement a Windows client deployment by using MDT**
+* **Skill 1.4 : Configure remote management**
 
-1. Choose an appropriate device join type. <br>
-[Microsoft device join types](https://learn.microsoft.com/en-us/entra/identity/devices/)
-1. Join devices to Microsoft Entra ID
-1. Register devices to Microsoft Entra ID
-1. Plan and implement groups for devices in Microsoft Entra ID
+### Skill 1.1
 
+1. Select a deployment tool based on requirements
+1. Choose between migrate and rebuild
+1. Choose an imaging and/or provisioning strategy
+1. Select a Windows edition based on requirements
+1. Implement subscription-based activation
 
+### Notes
 
-***
+Windows 11 is released using a continous delivery model known as Windows as a Service, with a new version of Windows 11 available annually.
 
-**Enroll devices to Microsoft Intune**
+Methods for deploying and configuring Windows
 
-* Configure enrollment settings
-* Configure automatic enrollment for Windows and bulk enrollment for iOS and Android
-* Configure enrollment profiles for Android devices, including fully managed, dedicated, corporate owned, and work profile
+|Method|Description|
+|------|-----------|
+|Windows Autopilot| Transforms an existing Windows 11 installation, join the device to Azure AD, and enroll it into a Mobile Device Management solution to complete the configuration. Deploy Windows 11 on an existing Windows 7,8.1, or 10 device|
+|Windows 11 subscription activation| Upgrade the Windows edition seamlessly without requiring intervention or rebooting of the device|
+|Azure AD / MDM | Cloud-based identity and management solution offering device,app, and security configuration|
+|Provisioning packages|Small distributable .appx files that securely transform devices to meet organizational requirements|
+|In-place upgrade| Upgrade an earlier version of Windows to Windows 10 while retaining all apps,user data, and settings|
+|Bare metal| Deploy Windows 11 to newly built devices or wipe existing devices and deploy fresh Windows 11 images to them|
+|Refresh(wipe and load)| Re-use existing devices. Retain user state(user data, Windows, and app settings). Wipe devices, deploy Windows 11 images to them and finally, restore the user state.|
+|Replace|Purchase new devices. Back up the user state from the current device. Transform or wipe a pre-installed Windows 11 installation and restore the user state|
+
+### Dynamic provisioning
+
+**Traditional approach**
+
+* Purchase or reprovision a device
+* Wipe the device
+* Replace the preinstalled operating system with a customized image
+* Join an on-premises Active Directory
+* Apply Group Policy settings
+* Manage apps using Configuration Manager or MDT
+
+**Cloud-based approach**
+
+* Purchase or re-provision a device
+* Apply a transformation to the preinstalled operating system
+* Join Azure AD and enroll in MDM
+* Use MDM to configure the device, enforce compliance with corporate policies, and add,
+* remove, and configure apps
+
+***Dynamic provisioning seeks to avoid needing on-premises infrastructure and resource-intensive reimaging procedures.***
