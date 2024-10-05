@@ -15,7 +15,7 @@
 
 ### Notes
 
-Windows 11 is released using a continous delivery model known as Windows as a Service, with a new version of Windows 11 available annually.
+Windows 11 is released using a continous delivery model known as **_Windows as a Service_**, with a new version of Windows 11 available annually.
 
 Methods for deploying and configuring Windows
 
