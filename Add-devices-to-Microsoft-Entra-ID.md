@@ -1,27 +1,16 @@
-## Choose device join type
+The goal of Microsoft Entra registered - also known as Workplace joined - devices is to provide your users with support for bring your own device (BYOD) or mobile device scenarios. In these scenarios, a user can access your organization's resources using a personal device.
 
-Microsoft Entra Registered Devices
-Microsoft Entra Registered Devices are devices that have been associated with an Microsoft Entra ID tenant but remain primarily managed by a personal account. These devices are typically non-domain-joined and are often personal devices used to access corporate resources.
+|Microsoft Entra registered | Description|
+|-- | --|
+Definition | Registered to Microsoft Entra ID without requiring organizational account to sign in to the device
+Primary audience | Applicable to all users with the following criteria:Bring your own deviceMobile devices
+Device ownership | User or Organization
+Operating Systems | Windows 10 or newermacOS 10.15iOS 15AndroidLinux:Ubuntu 20.04/22.04 LTSRed Hat Enterprise Linux 8/9 LTS
+Provisioning | Windows 10 or newer – SettingsiOS/Android – Company Portal or Microsoft Authenticator appmacOS – Company PortalLinux - Intune Agent
+Device sign in options | End-user local credentialsPasswordWindows HelloPINBiometrics or pattern for other devices
+Device management | Mobile Device Management (example: Microsoft Intune)Mobile Application Management
+Key capabilities | Single sign-on (SSO) to cloud resourcesConditional Access when enrolled into IntuneConditional Access via App protection policyEnables Phone sign in with Microsoft Authenticator app
 
-Key characteristics of Microsoft Entra Registered Devices:
-Ideal for bring-your-own-device (BYOD) scenarios.
-Allows access to Microsoft Entra ID resources.
-Limited management control compared to domain-joined devices.
-
-
-Microsoft Entra Joined Devices
-Microsoft Entra Joined Devices are domain-joined devices that have established a trust relationship with Microsoft Entra ID. These devices are fully registered in Microsoft Entra ID and are managed centrally through Microsoft Entra ID policies and settings.
-
-Key characteristics of Microsoft Entra Joined Devices:
-Full integration with Microsoft Entra ID for policy enforcement and access control.
-Supports single sign-on (SSO) and conditional access policies.
-Enables seamless access to Azure and Microsoft 365 resources.
-
-
-Microsoft Entra Hybrid Joined Devices
-Microsoft Entra Hybrid Joined Devices represent devices that are domain-joined to an on-premises Active Directory and have established a connection with Microsoft Entra ID. This hybrid approach allows organizations to retain their existing on-premises infrastructure while leveraging Microsoft Entra ID features.
-
-Key characteristics of Microsoft Entra Hybrid Joined Devices:
-Combines the capabilities of on-premises AD and Microsoft Entra ID.
-Enables seamless access to both on-premises and cloud resources.
-Requires Microsoft Entra Connect to synchronize on-premises AD with Microsoft Entra ID.
+<!--EndFragment-->
+</body>
+</html>
