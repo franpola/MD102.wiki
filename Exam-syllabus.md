@@ -23,7 +23,7 @@ You must have experience with Microsoft Entra ID and Microsoft 365 technologies,
 
 ## Prepare infrastructure for devices (25–30%)
 ### Add devices to Microsoft Entra ID
-* Choose an appropriate device join type
+* [Choose an appropiate device join type](https://github.com/franpola/MD102/wiki/Add-devices-to-Microsoft-Entra-ID#choose-device-join-type)
 * Join devices to Microsoft Entra ID
 * Register devices to Microsoft Entra ID
 * Plan and implement groups for devices in Microsoft Entra ID
