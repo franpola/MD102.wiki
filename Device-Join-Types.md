@@ -87,7 +87,7 @@ Device management | Group Policy
   | Configuration Manager standalone or co-management with Microsoft Intune
 Key capabilities | single sign-on (SSO) to both cloud and on-premises resources
   | Conditional Access through Domain join or through Intune if co-managed
-  | Self-service Password Reset and Windows Hello PIN reset on lock screen
+  | [Self-service Password Reset and Windows Hello PIN reset on lock screen](https://learn.microsoft.com/en-us/entra/identity/authentication/howto-sspr-windows)
 
 ### Scenarios
 Use Microsoft Entra hybrid joined devices if:
