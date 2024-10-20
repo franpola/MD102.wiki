@@ -91,23 +91,3 @@ Key capabilities | single sign-on (SSO) to both cloud and on-premises resources
   | Conditional Access through Domain join or through Intune if co-managed
   | Self-service Password Reset and Windows Hello PIN reset on lock screen
 
-<!--EndFragment-->
-</body>
-</html>Microsoft Entra hybrid join	Description
-Definition	Joined to on-premises Microsoft Windows Server Active Directory and Microsoft Entra ID requiring organizational account to sign in to the device
-Primary audience	Suitable for hybrid organizations with existing on-premises Microsoft Windows Server Active Directory infrastructure
-Applicable to all users in an organization
-Device ownership	Organization
-Operating Systems	Windows 11 or Windows 10 except Home editions
-Windows Server 2016, 2019, and 2022
-Provisioning	Windows 11, Windows 10, Windows Server 2016/2019/2022
-Domain join by IT and autojoin via Microsoft Entra Connect or AD FS config
-Domain join by Windows Autopilot and autojoin via Microsoft Entra Connect or AD FS config
-Device sign in options	Organizational accounts using:
-Password
-[Passwordless](https://learn.microsoft.com/en-us/entra/identity/authentication/concept-authentication-passwordless) options like [Windows Hello for Business](https://learn.microsoft.com/en-us/windows/security/identity-protection/hello-for-business/hello-planning-guide) and FIDO2.0 security keys.
-Device management	[Group Policy](https://learn.microsoft.com/en-us/mem/configmgr/comanage/faq#my-environment-has-too-many-group-policy-objects-and-legacy-authenticated-apps--do-i-have-to-use-hybrid-azure-ad-)
-[Configuration Manager standalone or co-management with Microsoft Intune](https://learn.microsoft.com/en-us/mem/configmgr/comanage/overview)
-Key capabilities	single sign-on (SSO) to both cloud and on-premises resources
-Conditional Access through Domain join or through Intune if co-managed
-[Self-service Password Reset and Windows Hello PIN reset on lock screen](https://learn.microsoft.com/en-us/entra/identity/authentication/howto-sspr-windows)
