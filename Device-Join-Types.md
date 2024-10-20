@@ -23,8 +23,6 @@ Another user wants to access their organizational email on their personal Androi
 ## Microsoft Entra joined
 Any organization can deploy Microsoft Entra joined devices no matter the size or industry. Microsoft Entra join works even in hybrid environments, enabling access to both cloud and on-premises apps and resources.
 
-<html>
-<body>
 
 Microsoft Entra join | Description
 -- | --
@@ -55,7 +53,7 @@ Microsoft Entra join can be accomplished using:
 
 Microsoft Entra joined devices can still maintain single sign-on access to on-premises resources when they are on the organization's network. Devices that are Microsoft Entra joined can still authenticate to on-premises servers like file, print, and other applications.
 
-## Scenarios
+### Scenarios
 Microsoft Entra join can be used in various scenarios like:
 
 * You want to transition to cloud-based infrastructure using Microsoft Entra ID and MDM like Intune.
@@ -91,7 +89,7 @@ Key capabilities | single sign-on (SSO) to both cloud and on-premises resources
   | Conditional Access through Domain join or through Intune if co-managed
   | Self-service Password Reset and Windows Hello PIN reset on lock screen
 
-## Scenarios
+### Scenarios
 Use Microsoft Entra hybrid joined devices if:
 
 * You want to continue to use [Group Policy](https://learn.microsoft.com/en-us/mem/configmgr/comanage/faq#my-environment-has-too-many-group-policy-objects-and-legacy-authenticated-apps--do-i-have-to-use-hybrid-azure-ad-) to manage device configuration.
