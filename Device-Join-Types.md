@@ -83,7 +83,7 @@ Provisioning | Windows 11, Windows 10, Windows Server 2016/2019/2022
 Device sign in options | Organizational accounts using:
   | Password
   | Passwordless options like Windows Hello for Business and FIDO2.0 security keys.
-Device management | Group Policy
+Device management | [Group Policy](https://learn.microsoft.com/en-us/mem/configmgr/comanage/faq#my-environment-has-too-many-group-policy-objects-and-legacy-authenticated-apps--do-i-have-to-use-hybrid-azure-ad-)
   | Configuration Manager standalone or co-management with Microsoft Intune
 Key capabilities | single sign-on (SSO) to both cloud and on-premises resources
   | Conditional Access through Domain join or through Intune if co-managed
