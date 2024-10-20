@@ -1,4 +1,5 @@
-## Microsoft Entra registered
+## Microsoft Entra registered  
+
 
 The goal of **Microsoft Entra registered** - also known as Workplace joined - devices is to provide your users with support for bring your own device (BYOD) or mobile device scenarios. In these scenarios, a user can access your organization's resources using a personal device.
 
