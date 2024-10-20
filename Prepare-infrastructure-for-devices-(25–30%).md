@@ -97,3 +97,5 @@ Use Microsoft Entra hybrid joined devices if:
 * You want to continue to use [Group Policy](https://learn.microsoft.com/en-us/mem/configmgr/comanage/faq#my-environment-has-too-many-group-policy-objects-and-legacy-authenticated-apps--do-i-have-to-use-hybrid-azure-ad-) to manage device configuration.
 * You want to continue to use existing imaging solutions to deploy and configure devices.
 * You have Win32 apps deployed to these devices that rely on Active Directory machine authentication.
+
+## Join devices to Microsoft Entra ID
