@@ -84,7 +84,7 @@ Device sign in options | Organizational accounts using:
   | Password
   | Passwordless options like Windows Hello for Business and FIDO2.0 security keys.
 Device management | [Group Policy](https://learn.microsoft.com/en-us/mem/configmgr/comanage/faq#my-environment-has-too-many-group-policy-objects-and-legacy-authenticated-apps--do-i-have-to-use-hybrid-azure-ad-)
-  | Configuration Manager standalone or co-management with Microsoft Intune
+  | [Configuration Manager standalone or co-management with Microsoft Intune](https://learn.microsoft.com/en-us/mem/configmgr/comanage/overview 3)e
 Key capabilities | single sign-on (SSO) to both cloud and on-premises resources
   | Conditional Access through Domain join or through Intune if co-managed
   | [Self-service Password Reset and Windows Hello PIN reset on lock screen](https://learn.microsoft.com/en-us/entra/identity/authentication/howto-sspr-windows)
