@@ -34,7 +34,7 @@ You must have experience with Microsoft Entra ID and Microsoft 365 technologies,
 * Configure automatic enrollment for Windows and bulk enrollment for iOS and Android
    * [Link](https://learn.microsoft.com/en-us/mem/intune/enrollment/windows-enroll)
 * Configure enrollment profiles for Android devices, including fully managed, dedicated, corporate owned, and work profile
-
+   * [Link](https://learn.microsoft.com/en-us/mem/intune/fundamentals/deployment-guide-enrollment-android)
 ### Implement identity and compliance
 * Manage roles in Intune
 * Implement compliance policies for all supported device platforms by using Intune
