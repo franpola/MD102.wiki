@@ -38,6 +38,7 @@ You must have experience with Microsoft Entra ID and Microsoft 365 technologies,
 ### Implement identity and compliance
 * Manage roles in Intune
 * Implement compliance policies for all supported device platforms by using Intune
+  * Compliance policies establish the regulations and configurations that a device must adhere to in order to be deemed compliant with Conditional Access policies. Additionally, compliance policies can be used to track and rectify compliance problems with devices independently of Conditional Access, starting with the Configuration Manager assessment rule.
 * Implement Conditional Access policies that require a compliance status
 * Configure Windows Hello for Business
 * Implement and manage Local Administrative Passwords Solution (LAPS) for Microsoft Entra ID
