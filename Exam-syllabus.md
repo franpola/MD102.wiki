@@ -1,3 +1,5 @@
+$\color{#f00}{\textsf{lorem ipsum}}$
+
 ## Audience profile
 As a candidate for this exam, you have subject matter expertise managing devices and client applications in a Microsoft 365 tenant by using Microsoft Intune. You’re responsible for:
 
@@ -21,12 +23,23 @@ You must have experience with Microsoft Entra ID and Microsoft 365 technologies,
 
 **Protect devices (15–20%)**
 
-## Prepare infrastructure for devices (25–30%)
+## 1. Prepare infrastructure for devices (25–30%)
 ### Add devices to Microsoft Entra ID
+* Microsoft Entra ID
 * [Choose an appropiate device join type](https://github.com/franpola/MD102/wiki/Add-devices-to-Microsoft-Entra-ID#choose-device-join-type)
 * Join devices to Microsoft Entra ID
 * Register devices to Microsoft Entra ID
 * Plan and implement groups for devices in Microsoft Entra ID
+
+Notes to Microsoft Entra ID
+ - Flat, no container hierarchy
+ - less fine-grained admin control
+ - uses RBAC
+ - Has profiles and group assignments
+ - Relies on Security Assertion Markup Language(SAML), an open standard based on XML that allows SSO and identity federation and Oauth
+ 
+
+
 
 ### Enroll devices to Microsoft Intune
 * Configure enrollment settings
