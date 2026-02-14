@@ -5,7 +5,7 @@ Welcome to the MD102 wiki!
 <details> 
 <summary>
 
-## Prepare infrastructure for devices (25–30%)
+### Prepare infrastructure for devices (25–30%)
 
 </summary> 
 
